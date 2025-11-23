@@ -92,6 +92,7 @@ def main():
 
         except Exception as e:
             print(e)
+            print(e.with_traceback)
             return
         
         if i == 19:
